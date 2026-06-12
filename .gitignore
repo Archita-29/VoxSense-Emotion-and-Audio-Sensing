@@ -1,0 +1,96 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+venv*/
+backend/venv311/
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Misc
+*.swp
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+venv/
+venv311/
+.venv/
+
+# Project-specific virtualenvs
+backend/venv311/
+
+
+# Model artifacts
+/model/*.pkl
+/model/*.joblib
+
+# Temporary files
+*.log
+*.tmp
+
+# Node
+node_modules/
+/dist
+frontend/node_modules/
+
+# IDE
+.vscode/
+.DS_Store
+# Python
+venv/
+.venv/
+venv311/
+venv311_backup/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment variables
+.env
+frontend/.env
+
+# OS files
+.DS_Store
+
+frontend/package-lock.json
+frontend/package.json
